@@ -1,0 +1,83 @@
+MANUEL CLIENT — ATELIER VALMONT
+Document de reference interne. Entreprise fictive, utilisee pour la demonstration.
+Derniere mise a jour : juillet 2026.
+
+--------------------------------------------------
+1. PRESENTATION
+--------------------------------------------------
+Atelier Valmont concoit et fabrique du mobilier sur mesure pour les particuliers et les
+bureaux. L'atelier est base a Lyon. L'equipe compte douze personnes : six ebenistes,
+deux dessinateurs, trois personnes a l'administration et un responsable de la logistique.
+
+--------------------------------------------------
+2. POLITIQUE DE REMBOURSEMENT
+--------------------------------------------------
+Les remboursements sont possibles sous 14 jours apres l'achat, sur demande ecrite
+adressee a contact@atelier-valmont.example. Passe ce delai, aucun remboursement n'est
+accorde, mais un avoir valable un an peut etre emis a titre commercial.
+
+Le remboursement est integral si le meuble n'a pas ete utilise et se trouve dans son
+emballage d'origine. Si le meuble a ete monte ou utilise, une decote de 20 % est
+appliquee pour couvrir la remise en etat.
+
+Les meubles fabriques sur mesure a partir de dimensions fournies par le client ne sont
+pas remboursables, sauf defaut de fabrication avere.
+
+--------------------------------------------------
+3. GARANTIE
+--------------------------------------------------
+Tous les meubles sont garantis 5 ans contre les defauts de fabrication : assemblage,
+collage, finition, qualite du bois. La garantie couvre la reparation en atelier ou le
+remplacement de la piece defectueuse, au choix de l'Atelier.
+
+La garantie ne couvre pas : l'usure normale, les rayures et chocs, les degats causes par
+l'humidite ou une exposition prolongee au soleil, ni les modifications faites par le
+client ou par un tiers.
+
+Pour activer la garantie, le client envoie une photo du defaut et son numero de commande.
+Une reponse est apportee sous 3 jours ouvres.
+
+--------------------------------------------------
+4. DELAIS DE FABRICATION ET DE LIVRAISON
+--------------------------------------------------
+Un meuble standard est fabrique en 4 a 6 semaines. Un meuble sur mesure demande 8 a 12
+semaines selon la complexite et la disponibilite des essences de bois.
+
+La livraison est assuree par un transporteur partenaire. Elle est gratuite a partir de
+1 200 euros d'achat. En dessous, elle est facturee 90 euros en France metropolitaine.
+
+Le client est prevenu 48 heures avant la livraison. Deux creneaux sont proposes. Si le
+client est absent lors des deux creneaux, une nouvelle livraison est facturee 45 euros.
+
+--------------------------------------------------
+5. DEVIS ET PAIEMENT
+--------------------------------------------------
+Tout projet sur mesure commence par un devis gratuit, valable 30 jours.
+
+Le paiement se fait en deux fois : 40 % a la commande, le solde a la livraison. Pour les
+commandes superieures a 5 000 euros, un echelonnement en trois fois est possible sans
+frais, sur demande.
+
+Les moyens de paiement acceptes sont le virement bancaire et la carte bancaire. Les
+cheques ne sont plus acceptes depuis janvier 2026.
+
+--------------------------------------------------
+6. ENTRETIEN DU MOBILIER
+--------------------------------------------------
+Le bois huile se nettoie a l'eau tiede avec un chiffon doux. Ne jamais utiliser de
+produit abrasif ni de nettoyant a base d'alcool.
+
+Une application d'huile d'entretien est recommandee une fois par an pour les plateaux de
+table, deux fois par an pour les plans de travail de cuisine.
+
+Il est conseille de ne pas placer un meuble en bois massif a moins de 50 cm d'une source
+de chaleur directe.
+
+--------------------------------------------------
+7. RECLAMATIONS
+--------------------------------------------------
+Toute reclamation doit etre adressee par ecrit. Un accuse de reception est envoye sous
+24 heures. Le dossier est traite sous 10 jours ouvres.
+
+Si aucune solution n'est trouvee, le client peut saisir le mediateur de la consommation
+dont les coordonnees figurent sur les conditions generales de vente.

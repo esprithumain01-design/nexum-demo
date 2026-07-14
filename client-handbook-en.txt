@@ -1,0 +1,79 @@
+CLIENT HANDBOOK — ATELIER VALMONT
+Internal reference document. Fictional company, used for demonstration purposes.
+Last updated: July 2026.
+
+--------------------------------------------------
+1. ABOUT
+--------------------------------------------------
+Atelier Valmont designs and builds custom furniture for homes and offices. The workshop
+is based in Lyon, France. The team is twelve people: six cabinetmakers, two draughtsmen,
+three administrative staff and one logistics manager.
+
+--------------------------------------------------
+2. REFUND POLICY
+--------------------------------------------------
+Refunds are available within 14 days of purchase, on written request sent to
+contact@atelier-valmont.example. After that period no refund is granted, but a credit
+note valid for one year may be issued as a commercial gesture.
+
+The refund is full if the item has not been used and is still in its original packaging.
+If the item has been assembled or used, a 20% deduction is applied to cover restoration.
+
+Furniture made to measure from dimensions supplied by the customer is not refundable,
+unless there is a proven manufacturing defect.
+
+--------------------------------------------------
+3. WARRANTY
+--------------------------------------------------
+All furniture carries a 5-year warranty against manufacturing defects: joinery, glueing,
+finish and timber quality. The warranty covers repair in the workshop or replacement of
+the defective part, at the workshop's discretion.
+
+The warranty does not cover: normal wear, scratches and impacts, damage caused by damp or
+prolonged sun exposure, or any modification made by the customer or a third party.
+
+To claim under warranty, the customer sends a photo of the defect and the order number.
+A reply is issued within 3 working days.
+
+--------------------------------------------------
+4. LEAD TIMES AND DELIVERY
+--------------------------------------------------
+A standard item is built in 4 to 6 weeks. A made-to-measure item takes 8 to 12 weeks
+depending on complexity and timber availability.
+
+Delivery is handled by a partner carrier. It is free on orders above 1,200 euros. Below
+that, it is charged at 90 euros within mainland France.
+
+The customer is notified 48 hours before delivery and offered two time slots. If the
+customer is absent for both, a new delivery is charged at 45 euros.
+
+--------------------------------------------------
+5. QUOTES AND PAYMENT
+--------------------------------------------------
+Every custom project starts with a free quote, valid for 30 days.
+
+Payment is in two instalments: 40% on order, the balance on delivery. For orders above
+5,000 euros, payment in three interest-free instalments is available on request.
+
+Accepted payment methods are bank transfer and card. Cheques have not been accepted since
+January 2026.
+
+--------------------------------------------------
+6. CARE AND MAINTENANCE
+--------------------------------------------------
+Oiled wood should be cleaned with lukewarm water and a soft cloth. Never use abrasive
+products or alcohol-based cleaners.
+
+A coat of maintenance oil is recommended once a year for table tops, and twice a year for
+kitchen worktops.
+
+Solid wood furniture should not be placed within 50 cm of a direct heat source.
+
+--------------------------------------------------
+7. COMPLAINTS
+--------------------------------------------------
+All complaints must be submitted in writing. Receipt is acknowledged within 24 hours. The
+case is handled within 10 working days.
+
+If no solution is found, the customer may refer the matter to the consumer ombudsman
+whose details appear in the general terms of sale.
